@@ -12,10 +12,10 @@ Propietario: `rognier` · Última actualización: 2026-12-18
 
 | Repo | Qué contiene | Cuándo consultarlo |
 |---|---|---|
-| [`router-lab`](https://github.com/TUUSUARIO/router-lab) | Exports de RouterOS saneados, scripts `.rsc`, notas de laboratorio CHR/GNS3, checklist de hardening marcada | "revisa mi configuración del MikroTik", cambios de firewall/VPN |
-| [`infra-docker`](https://github.com/TUUSUARIO/infra-docker) | `compose.yaml` de mailcow/Nextcloud/uptime-kuma, `.env.example`, notas de despliegue, plan de backup | "monta/arregla el correo o la nube", diagnóstico de TLS o entregabilidad |
-| [`landing-demo`](https://github.com/TUUSUARIO/landing-demo) | Web actual (HTML/CSS o Next), capturas, textos y métricas de Lighthouse | "analiza mi web y dame una versión mejorada" |
-| [`skills-bank`](https://github.com/TUUSUARIO/skills-bank) | `skills/` con las 6 SKILL.md, `_lib/bootstrap.sh`, `_lib/doctor.sh`, guías en Markdown | arrancar en conversación nueva sin reconstruir nada |
+| [`router-lab`](https://github.com/rognier/router-lab) | Exports de RouterOS saneados, scripts `.rsc`, notas de laboratorio CHR/GNS3, checklist de hardening marcada | "revisa mi configuración del MikroTik", cambios de firewall/VPN |
+| [`infra-docker`](https://github.com/rognier/infra-docker) | `compose.yaml` de mailcow/Nextcloud/uptime-kuma, `.env.example`, notas de despliegue, plan de backup | "monta/arregla el correo o la nube", diagnóstico de TLS o entregabilidad |
+| [`landing-demo`](https://github.com/rognier/landing-demo) | Web actual (HTML/CSS o Next), capturas, textos y métricas de Lighthouse | "analiza mi web y dame una versión mejorada" |
+| [`skills-bank`](https://github.com/rognier/skills-bank) | `skills/` con las 6 SKILL.md, `_lib/bootstrap.sh`, `_lib/doctor.sh`, guías en Markdown | arrancar en conversación nueva sin reconstruir nada |
 
 **Nada de esto lleva secretos.** Variables con `.env.example`; claves, tokens y contraseñas fuera.
 Los `/export` de router van saneados: IPs públicas, usuarios y claves tapados.
@@ -48,7 +48,7 @@ Adjunto captura. Prioriza rendimiento móvil y accesibilidad.
 ```
 
 ```
-Lee github.com/TUUSUARIO/skills-bank y usa la skill revisar-codigo sobre este repo: <url>
+Lee github.com/rognier/skills-bank y usa la skill revisar-codigo sobre este repo: <url>
 ```
 
 ---
