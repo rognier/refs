@@ -4,7 +4,7 @@
 > (lo que hay que revisar de verdad) y luego las tablas por área (fuentes de verdad públicas).
 > Los repos de referencia son públicos: se clonan por URL, no hace falta copiarlos.
 
-Propietario: `TUUSUARIO` · Última actualización: 2026-12-18
+Propietario: `rognier` · Última actualización: 2026-12-18
 
 ---
 
@@ -33,7 +33,7 @@ Los `/export` de router van saneados: IPs públicas, usuarios y claves tapados.
 ## Cómo pido las cosas
 
 ```
-Revisa github.com/TUUSUARIO/router-lab, exports/config-2026-12-18.rsc.
+Revisa github.com/rognier/router-lab, exports/config-2026-12-18.rsc.
 RouterOS 7.15, CHR para pruebas. Foco: reglas de input y servicios expuestos.
 ```
 
@@ -43,7 +43,7 @@ Ya tengo A, MX y SPF. Necesito DKIM + DMARC y el compose.
 ```
 
 ```
-Analiza github.com/TUUSUARIO/landing-demo y dame una versión mejorada.
+Analiza github.com/rognier/landing-demo y dame una versión mejorada.
 Adjunto captura. Prioriza rendimiento móvil y accesibilidad.
 ```
 
